@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کافه آفتاب | تجربه طعم آرامش</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Tahoma,sans-serif;background:#f8f4ed;color:#30251e;line-height:1.8}
+header{background:#30251e;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+.logo{font-size:25px;color:#e5b66c;font-weight:bold}
+nav{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px;transition:.3s}
+nav a:hover{color:#e5b66c}
+.menu-icon{background:#c58b45;color:white!important;padding:9px 15px;border-radius:8px;font-weight:bold}
+.menu-icon:hover{background:#a66e2e}
+.hero{min-height:550px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:white;padding:30px}
+.hero h1{font-size:45px;margin-bottom:15px}
+.hero p{font-size:18px;margin-bottom:25px}
+.btn{display:inline-block;background:#c58b45;color:white;padding:12px 28px;border-radius:8px;text-decoration:none;transition:.3s}
+.btn:hover{background:#a66e2e}
+section{padding:65px 8%;text-align:center}
+.section-title{font-size:30px;margin-bottom:35px;color:#704b2b}
+.about p{max-width:750px;margin:auto}
+.menu-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.menu-item{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #00000012;transition:.3s}
+.menu-item:hover{transform:translateY(-5px)}
+.menu-item img{width:100%;height:180px;object-fit:cover}
+.menu-info{padding:18px}
+.price{color:#b47732;font-weight:bold;margin-top:8px}
+.full-menu{margin-top:35px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.gallery img{width:100%;height:210px;object-fit:cover;border-radius:10px;transition:.3s}
+.gallery img:hover{transform:scale(1.03)}
+.review{background:white;padding:25px;border-radius:12px;max-width:650px;margin:15px auto;box-shadow:0 3px 12px #00000010}
+.contact{background:#eee3d2}
+.contact p{margin:10px}
+form{max-width:500px;margin:25px auto;display:flex;flex-direction:column;gap:12px}
+input,textarea,button{padding:13px;border:1px solid #ddd;border-radius:7px;font-family:inherit;font-size:14px}
+button{background:#704b2b;color:white;cursor:pointer;transition:.3s}
+button:hover{background:#a66e2e}
+footer{background:#30251e;color:white;text-align:center;padding:25px}
+@media(max-width:700px){
+header{flex-direction:column;gap:15px}
+nav{justify-content:center;gap:12px}
+.hero h1{font-size:32px}
+.hero p{font-size:15px}
+.section-title{font-size:25px}
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">☀ کافه آفتاب</div>
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#about">درباره ما</a>
+        <a href="menu.html" class="menu-icon">☰ منوی کافه</a>
+        <a href="#gallery">گالری</a>
+        <a href="#contact">تماس با ما</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>به کافه آفتاب خوش آمدید</h1>
+    <p>طعم آرامش را در هر فنجان تجربه کنید.</p>
+    <a href="menu.html" class="btn">مشاهده منوی کامل</a>
+</div>
+
+<section class="about" id="about">
+    <h2 class="section-title">درباره کافه ما</h2>
+    <p>کافه آفتاب جایی برای تجربه لحظات آرام و لذت‌بخش است. ما با استفاده از مواد اولیه باکیفیت و نوشیدنی‌های تازه تلاش می‌کنیم بهترین تجربه را برای شما فراهم کنیم. منتظر حضور گرم شما هستیم.</p>
+</section>
+
+<section id="menu">
+    <h2 class="section-title">پیشنهادهای ویژه کافه</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="کاپوچینو">
+            <div class="menu-info"><h3>کاپوچینو</h3><p>قهوه اسپرسو با شیر و کف شیر</p><div class="price">۱۲۰ هزار تومان</div></div>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="آیس کافی">
+            <div class="menu-info"><h3>آیس کافی</h3><p>قهوه سرد و خنک مخصوص</p><div class="price">۱۳۰ هزار تومان</div></div>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600" alt="لاته">
+            <div class="menu-info"><h3>لاته</h3><p>ترکیب اسپرسو و شیر تازه</p><div class="price">۱۱۰ هزار تومان</div></div>
+        </div>
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="کروسان">
+            <div class="menu-info"><h3>کروسان</h3><p>شیرینی تازه و خوشمزه</p><div class="price">۹۰ هزار تومان</div></div>
+        </div>
+    </div>
+    <div class="full-menu"><a href="menu.html" class="btn">مشاهده تمام ۲۰ محصول</a></div>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title">گالری تصاویر</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600" alt="قهوه">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="فضای کافه">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="داخل کافه">
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">نظرات مشتریان</h2>
+    <div class="review"><h3>⭐⭐⭐⭐⭐</h3><p>محیط بسیار زیبا و قهوه‌های باکیفیتی دارد.</p><strong>مشتری شماره یک</strong></div>
+    <div class="review"><h3>⭐⭐⭐⭐⭐</h3><p>یکی از بهترین کافه‌هایی است که تجربه کرده‌ام.</p><strong>مشتری شماره دو</strong></div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">تماس با ما</h2>
+    <p>📍 آدرس: تهران، خیابان ولیعصر</p>
+    <p>📞 تلفن: 021-12345678</p>
+    <p>📷 اینستاگرام: @cafe_aftab</p>
+    <p>🕒 ساعت کاری: ۹ صبح تا ۱۱ شب</p>
+    <h3>رزرو میز</h3>
+    <form id="reservationForm">
+        <input type="text" placeholder="نام شما" required>
+        <input type="tel" placeholder="شماره تماس" required>
+        <input type="date" required>
+        <textarea placeholder="توضیحات بیشتر"></textarea>
+        <button type="submit">ثبت درخواست رزرو</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 کافه آفتاب | تمامی حقوق محفوظ است.</p>
+    <p>با عشق برای دوستداران قهوه ❤️</p>
+</footer>
+
+<script>
+document.getElementById("reservationForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("درخواست شما ثبت شد! (نسخه نمایشی)");
+    this.reset();
+});
+</script>
+</body>
+</html>

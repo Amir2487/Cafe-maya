@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منوی کافه آفتاب</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tahoma,sans-serif;background:#f8f4ed;color:#30251e;line-height:1.8}
+header{background:#30251e;color:white;padding:20px 8%;display:flex;justify-content:space-between;align-items:center}
+.logo{color:#e5b66c;font-size:24px;font-weight:bold}
+header a{color:white;text-decoration:none;background:#a66e2e;padding:9px 17px;border-radius:7px}
+.hero{background:#704b2b;color:white;text-align:center;padding:45px 15px}
+.hero h1{font-size:32px;margin-bottom:10px}
+.container{padding:35px 8%}
+.category{color:#a66e2e;font-size:23px;margin:35px 0 18px;border-bottom:2px solid #dfc8a7;padding-bottom:8px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.product{background:white;border-radius:12px;padding:20px;box-shadow:0 3px 12px #00000012;transition:.3s}
+.product:hover{transform:translateY(-4px)}
+.product h3{font-size:17px;margin-bottom:8px}
+.product p{color:#777;font-size:13px}
+.price{color:#a66e2e;font-weight:bold;margin-top:12px;font-size:16px}
+footer{background:#30251e;color:white;text-align:center;padding:22px;margin-top:40px}
+@media(max-width:500px){
+header{flex-direction:column;gap:15px}
+.hero h1{font-size:25px}
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">☀ کافه آفتاب</div>
+    <a href="index.html">بازگشت به خانه ←</a>
+</header>
+
+<div class="hero">
+    <h1>منوی کافه آفتاب ☕</h1>
+    <p>طعم مورد علاقه خودت رو انتخاب کن!</p>
+</div>
+
+<div class="container">
+<h2 class="category">☕ قهوه‌های گرم</h2>
+<div class="products">
+    <div class="product"><h3>۱. اسپرسو</h3><p>قهوه غلیظ و خوش عطر</p><div class="price">۸۰ هزار تومان</div></div>
+    <div class="product"><h3>۲. آمریکانو</h3><p>اسپرسو با آب داغ</p><div class="price">۹۰ هزار تومان</div></div>
+    <div class="product"><h3>۳. کاپوچینو</h3><p>قهوه با شیر و کف شیر</p><div class="price">۱۲۰ هزار تومان</div></div>
+    <div class="product"><h3>۴. لاته</h3><p>اسپرسو و شیر تازه</p><div class="price">۱۱۰ هزار تومان</div></div>
+    <div class="product"><h3>۵. موکا</h3><p>ترکیب قهوه و شکلات</p><div class="price">۱۳۰ هزار تومان</div></div>
+</div>
+
+<h2 class="category">🧊 نوشیدنی‌های سرد</h2>
+<div class="products">
+    <div class="product"><h3>۶. آیس کافی</h3><p>قهوه سرد و خنک</p><div class="price">۱۳۰ هزار تومان</div></div>
+    <div class="product"><h3>۷. آیس لاته</h3><p>شیر سرد و اسپرسو</p><div class="price">۱۴۰ هزار تومان</div></div>
+    <div class="product"><h3>۸. فراپه</h3><p>نوشیدنی سرد و کف‌دار</p><div class="price">۱۵۰ هزار تومان</div></div>
+    <div class="product"><h3>۹. موهیتو</h3><p>نعناع و لیموی تازه</p><div class="price">۱۲۰ هزار تومان</div></div>
+    <div class="product"><h3>۱۰. لیموناد</h3><p>آب لیموی طبیعی</p><div class="price">۱۰۰ هزار تومان</div></div>
+</div>
+
+<h2 class="category">🍵 چای و دمنوش</h2>
+<div class="products">
+    <div class="product"><h3>۱۱. چای سیاه</h3><p>چای ایرانی خوش عطر</p><div class="price">۵۰ هزار تومان</div></div>
+    <div class="product"><h3>۱۲. چای سبز</h3><p>چای سبز طبیعی</p><div class="price">۷۰ هزار تومان</div></div>
+    <div class="product"><h3>۱۳. دمنوش گل گاوزبان</h3><p>دمنوش گیاهی</p><div class="price">۸۰ هزار تومان</div></div>
+    <div class="product"><h3>۱۴. چای ماسالا</h3><p>چای با ادویه‌های معطر</p><div class="price">۱۱۰ هزار تومان</div></div>
+</div>
+
+<h2 class="category">🍰 کیک و دسر</h2>
+<div class="products">
+    <div class="product"><h3>۱۵. چیزکیک</h3><p>کیک پنیری خوشمزه</p><div class="price">۱۵۰ هزار تومان</div></div>
+    <div class="product"><h3>۱۶. براونی شکلاتی</h3><p>کیک شکلاتی نرم</p><div class="price">۱۲۰ هزار تومان</div></div>
+    <div class="product"><h3>۱۷. تیرامیسو</h3><p>دسر ایتالیایی</p><div class="price">۱۶۰ هزار تومان</div></div>
+    <div class="product"><h3>۱۸. کروسان</h3><p>شیرینی فرانسوی</p><div class="price">۹۰ هزار تومان</div></div>
+    <div class="product"><h3>۱۹. وافل</h3><p>وافل با شکلات</p><div class="price">۱۴۰ هزار تومان</div></div>
+    <div class="product"><h3>۲۰. بستنی</h3><p>بستنی مخصوص کافه</p><div class="price">۱۰۰ هزار تومان</div></div>
+</div>
+</div>
+
+<footer>
+    <p>© 2026 کافه آفتاب</p>
+    <p>از انتخاب شما متشکریم ❤️</p>
+</footer>
+</body>
+</html>
