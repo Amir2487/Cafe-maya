@@ -4,106 +4,281 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#211b17">
-<title>MAYA CAFE | منوی کافه</title>
+<meta name="theme-color" content="#211812">
+<title>MAYA CAFE | منوی کافه مایا</title>
 
 <style>
+*{box-sizing:border-box;margin:0;padding:0}
+
 :root{
- --dark:#211b17;
+ --dark:#211812;
  --brown:#493326;
- --gold:#b99768;
- --cream:#f6f2eb;
- --white:#fffefa;
- --muted:#887d72;
+ --gold:#c6a16b;
+ --cream:#f7f2e9;
+ --white:#fffdf9;
+ --muted:#8d8176;
 }
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+
 body{
- font-family:Tahoma,sans-serif;
- background:var(--cream);color:var(--dark);line-height:1.9;
+ font-family:Tahoma,Arial,sans-serif;
+ background:var(--cream);
+ color:var(--dark);
+ line-height:1.8;
 }
-a{text-decoration:none;color:inherit}
+
 header{
- background:var(--dark);color:white;padding:15px 7%;
- display:flex;justify-content:space-between;align-items:center;
- position:sticky;top:0;z-index:100;
+ background:var(--dark);
+ color:white;
+ padding:14px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ position:sticky;
+ top:0;
+ z-index:10;
 }
-.logo{font-family:Georgia,serif;font-size:29px;letter-spacing:4px;color:#d5b68b}
-.logo small{display:block;font-family:Tahoma;font-size:9px;letter-spacing:5px;text-align:center;color:#e9dfd2}
-header a.back{
- background:var(--gold);color:var(--dark);
- padding:8px 17px;font-size:12px;
+
+.logo{
+ color:var(--gold);
+ font-size:25px;
+ font-weight:bold;
+ letter-spacing:3px;
 }
+
+.logo small{
+ display:block;
+ text-align:center;
+ color:#e7d8c3;
+ font-size:9px;
+ letter-spacing:5px;
+ margin-top:-8px;
+}
+
+.home-btn{
+ background:var(--gold);
+ color:var(--dark);
+ text-decoration:none;
+ padding:9px 16px;
+ border-radius:5px;
+ font-size:12px;
+}
+
 .hero{
- min-height:300px;background:
- linear-gradient(#211b17a8,#211b17c9),
- url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500') center/cover;
- display:flex;flex-direction:column;justify-content:center;
- align-items:center;text-align:center;color:white;padding:35px 15px;
+ background:linear-gradient(90deg,#211812e8,#493326e8),
+ url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=85");
+ background-size:cover;
+ background-position:center;
+ color:white;
+ text-align:center;
+ padding:65px 15px;
 }
-.hero span{color:#d5b68b;letter-spacing:5px;font-size:11px}
-.hero h1{font-size:42px;font-weight:500;margin:12px 0}
-.hero p{font-size:13px;color:#e5dacf}
-.menu-nav{
- background:var(--white);padding:18px 5%;
- display:flex;justify-content:center;gap:12px;flex-wrap:wrap;
- border-bottom:1px solid #e9e0d4;
+
+.hero small{
+ color:var(--gold);
+ letter-spacing:5px;
 }
-.menu-nav a{
- border:1px solid #d9cbb8;padding:8px 16px;
- font-size:12px;transition:.3s;
+
+.hero h1{
+ font-size:35px;
+ margin:10px 0;
 }
-.menu-nav a:hover{background:var(--dark);color:white;border-color:var(--dark)}
-.container{max-width:1250px;margin:auto;padding:45px 7% 80px}
-.category{margin-top:48px;scroll-margin-top:100px}
-.category:first-child{margin-top:0}
-.category-heading{
- display:flex;align-items:center;gap:15px;margin-bottom:22px;
+
+.hero p{
+ color:#e5d9ca;
+ font-size:14px;
 }
-.category-heading h2{font-size:23px;font-weight:500;white-space:nowrap}
-.category-heading span{height:1px;background:#d6c6b1;flex:1}
+
+.container{
+ max-width:1200px;
+ margin:auto;
+ padding:35px 5%;
+}
+
+.intro{
+ text-align:center;
+ margin-bottom:22px;
+}
+
+.intro h2{font-size:23px}
+.intro p{font-size:12px;color:var(--muted)}
+
+.search{
+ max-width:500px;
+ margin:25px auto;
+}
+
+.search input{
+ width:100%;
+ padding:14px 18px;
+ border:1px solid #e4d8c8;
+ border-radius:30px;
+ outline:none;
+ font-family:inherit;
+ background:white;
+}
+
+.search input:focus{border-color:var(--gold)}
+
+.categories-nav{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:10px;
+ margin:25px 0 40px;
+}
+
+.categories-nav a{
+ text-decoration:none;
+ background:white;
+ color:var(--brown);
+ border:1px solid #e4d8c8;
+ padding:8px 17px;
+ border-radius:25px;
+ font-size:12px;
+}
+
+.categories-nav a:hover{
+ background:var(--dark);
+ color:var(--gold);
+}
+
+.category{
+ margin-bottom:45px;
+ scroll-margin-top:90px;
+}
+
+.category-title{
+ display:flex;
+ align-items:center;
+ gap:12px;
+ margin-bottom:20px;
+}
+
+.category-title h2{
+ font-size:21px;
+ white-space:nowrap;
+}
+
+.category-title span{
+ flex:1;
+ height:1px;
+ background:#d8c3a7;
+}
+
 .products{
- display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:20px;
 }
+
 .product{
- background:var(--white);border:1px solid #e9e0d5;
- display:flex;flex-direction:column;transition:.3s;overflow:hidden;
+ background:var(--white);
+ border:1px solid #eee4d8;
+ border-radius:10px;
+ overflow:hidden;
+ transition:.3s;
 }
-.product:hover{transform:translateY(-5px);box-shadow:0 10px 25px #0000000d}
-.product img{width:100%;height:175px;object-fit:cover;display:block}
-.product-info{padding:17px;flex:1;display:flex;flex-direction:column}
-.product h3{font-size:15px;font-weight:500}
-.product p{font-size:11px;color:var(--muted);margin:7px 0 12px}
-.price{color:#98744b;font-size:13px;font-weight:bold;margin-top:auto}
-.number{color:#b99768;font-size:11px;margin-left:5px}
-.note{
- margin-top:60px;background:var(--dark);color:#eee4d9;
- text-align:center;padding:35px 20px;
+
+.product:hover{
+ transform:translateY(-5px);
+ box-shadow:0 12px 25px #30201518;
 }
-.note h3{font-weight:500;color:#d5b68b;margin-bottom:8px}
-.note p{font-size:12px;color:#c5b7a8}
-footer{background:var(--dark);color:#d9d0c6;text-align:center;padding:30px}
-.footer-logo{font-family:Georgia,serif;color:#d5b68b;font-size:25px;letter-spacing:5px}
-footer p{font-size:11px;margin-top:8px;color:#a99b8c}
+
+.product img{
+ width:100%;
+ height:190px;
+ object-fit:cover;
+ display:block;
+ background:#e9dfd2;
+}
+
+.product-info{
+ padding:15px 17px;
+}
+
+.product h3{
+ font-size:16px;
+ margin-bottom:5px;
+}
+
+.product p{
+ color:var(--muted);
+ font-size:12px;
+ min-height:24px;
+}
+
+.product-bottom{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-top:1px solid #eee5da;
+ margin-top:12px;
+ padding-top:10px;
+}
+
+.price{
+ color:#98703e;
+ font-size:14px;
+ font-weight:bold;
+}
+
+.number{
+ color:#b8a895;
+ font-size:11px;
+}
+
+.empty{
+ display:none;
+ text-align:center;
+ padding:30px;
+ color:var(--muted);
+}
+
+footer{
+ background:var(--dark);
+ color:#d9cbbb;
+ text-align:center;
+ padding:30px 15px;
+ margin-top:40px;
+}
+
+.footer-logo{
+ color:var(--gold);
+ font-size:25px;
+ letter-spacing:4px;
+}
+
+footer p{font-size:12px;margin-top:5px}
+
 @media(max-width:800px){
  .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .product img{height:170px}
 }
-@media(max-width:550px){
- header{padding:12px 5%}
- .logo{font-size:24px}
- header a.back{font-size:10px;padding:8px 10px}
- .hero{min-height:240px}
- .hero h1{font-size:32px}
- .container{padding:30px 5% 55px}
- .products{gap:11px}
- .product img{height:130px}
- .product-info{padding:11px}
- .product h3{font-size:13px}
- .product p{font-size:10px}
- .price{font-size:11px}
- .category-heading h2{font-size:18px}
- .menu-nav{gap:7px;padding:13px 4%}
- .menu-nav a{font-size:10px;padding:7px 10px}
+
+@media(max-width:520px){
+ header{padding:12px 4%}
+ .logo{font-size:21px}
+ .home-btn{font-size:10px;padding:8px 10px}
+ .hero{padding:48px 12px}
+ .hero h1{font-size:27px}
+ .container{padding:28px 4%}
+ .products{grid-template-columns:1fr}
+ .product{
+  display:grid;
+  grid-template-columns:115px 1fr;
+  align-items:stretch;
+ }
+ .product img{
+  height:100%;
+  min-height:145px;
+ }
+ .product-info{padding:12px}
+ .product h3{font-size:14px}
+ .product p{font-size:11px}
+ .price{font-size:12px}
+ .category-title h2{font-size:17px}
+ .categories-nav{gap:7px}
+ .categories-nav a{font-size:10px;padding:7px 11px}
 }
 </style>
 </head>
@@ -111,167 +286,147 @@ footer p{font-size:11px;margin-top:8px;color:#a99b8c}
 <body>
 
 <header>
- <a href="index.html" class="logo">MAYA<small>COFFEE HOUSE</small></a>
- <a href="index.html" class="back">بازگشت به صفحه اصلی ←</a>
+ <div class="logo">MAYA<small>CAFE</small></div>
+ <a href="index.html" class="home-btn">بازگشت به صفحه اصلی ←</a>
 </header>
 
-<div class="hero">
- <span>DISCOVER OUR MENU</span>
- <h1>منوی مایا</h1>
- <p>انتخابی از طعم‌های خاص برای لحظات شما</p>
-</div>
-
-<nav class="menu-nav">
- <a href="#hot">قهوه گرم</a>
- <a href="#cold">نوشیدنی سرد</a>
- <a href="#tea">چای و دمنوش</a>
- <a href="#dessert">کیک و دسر</a>
-</nav>
+<section class="hero">
+ <small>M A Y A&nbsp; C A F E</small>
+ <h1>منوی کافه مایا</h1>
+ <p>انتخابی از طعم‌های خاص برای لحظه‌های آرام تو</p>
+</section>
 
 <main class="container">
 
-<section class="category" id="hot">
- <div class="category-heading"><h2>☕ قهوه‌های گرم</h2><span></span></div>
- <div class="products">
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600" alt="اسپرسو">
-   <div class="product-info"><h3><span class="number">01</span> اسپرسو</h3><p>قهوه غلیظ و خوش‌عطر</p><div class="price">۸۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600" alt="آمریکانو">
-   <div class="product-info"><h3><span class="number">02</span> آمریکانو</h3><p>اسپرسو با آب داغ</p><div class="price">۹۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600" alt="کاپوچینو">
-   <div class="product-info"><h3><span class="number">03</span> کاپوچینو</h3><p>قهوه با شیر و کف شیر</p><div class="price">۱۲۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="لاته">
-   <div class="product-info"><h3><span class="number">04</span> لاته</h3><p>اسپرسو و شیر تازه</p><div class="price">۱۱۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=600" alt="موکا">
-   <div class="product-info"><h3><span class="number">05</span> موکا</h3><p>ترکیب قهوه و شکلات</p><div class="price">۱۳۰ هزار تومان</div></div>
-  </article>
-
+ <div class="intro">
+  <h2>منوی اختصاصی مایا</h2>
+  <p>طعم مورد علاقه‌ات را انتخاب کن.</p>
  </div>
-</section>
 
-<section class="category" id="cold">
- <div class="category-heading"><h2>🧊 نوشیدنی‌های سرد</h2><span></span></div>
- <div class="products">
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="آیس کافی">
-   <div class="product-info"><h3><span class="number">06</span> آیس کافی</h3><p>قهوه سرد و خنک</p><div class="price">۱۳۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="آیس لاته">
-   <div class="product-info"><h3><span class="number">07</span> آیس لاته</h3><p>شیر سرد و اسپرسو</p><div class="price">۱۴۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600" alt="فراپه">
-   <div class="product-info"><h3><span class="number">08</span> فراپه</h3><p>نوشیدنی سرد و کف‌دار</p><div class="price">۱۵۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600" alt="موهیتو">
-   <div class="product-info"><h3><span class="number">09</span> موهیتو</h3><p>نعناع و لیموی تازه</p><div class="price">۱۲۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=600" alt="لیموناد">
-   <div class="product-info"><h3><span class="number">10</span> لیموناد</h3><p>آب لیموی طبیعی</p><div class="price">۱۰۰ هزار تومان</div></div>
-  </article>
-
+ <div class="search">
+  <input id="search" type="search" placeholder="نام محصول را جست‌وجو کن...">
  </div>
-</section>
 
-<section class="category" id="tea">
- <div class="category-heading"><h2>🍵 چای و دمنوش</h2><span></span></div>
- <div class="products">
+ <nav class="categories-nav">
+  <a href="#hot">قهوه گرم</a>
+  <a href="#cold">نوشیدنی سرد</a>
+  <a href="#tea">چای و دمنوش</a>
+  <a href="#dessert">کیک و دسر</a>
+ </nav>
 
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600" alt="چای سیاه">
-   <div class="product-info"><h3><span class="number">11</span> چای سیاه</h3><p>چای ایرانی خوش‌عطر</p><div class="price">۵۰ هزار تومان</div></div>
-  </article>
+ <div id="empty" class="empty">محصولی پیدا نشد.</div>
 
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600" alt="چای سبز">
-   <div class="product-info"><h3><span class="number">12</span> چای سبز</h3><p>چای سبز طبیعی</p><div class="price">۷۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=600" alt="دمنوش">
-   <div class="product-info"><h3><span class="number">13</span> دمنوش گل گاوزبان</h3><p>دمنوش گیاهی</p><div class="price">۸۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=600" alt="چای ماسالا">
-   <div class="product-info"><h3><span class="number">14</span> چای ماسالا</h3><p>چای با ادویه‌های معطر</p><div class="price">۱۱۰ هزار تومان</div></div>
-  </article>
-
- </div>
-</section>
-
-<section class="category" id="dessert">
- <div class="category-heading"><h2>🍰 کیک و دسر</h2><span></span></div>
- <div class="products">
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600" alt="چیزکیک">
-   <div class="product-info"><h3><span class="number">15</span> چیزکیک</h3><p>کیک پنیری خوشمزه</p><div class="price">۱۵۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600" alt="براونی">
-   <div class="product-info"><h3><span class="number">16</span> براونی شکلاتی</h3><p>کیک شکلاتی نرم</p><div class="price">۱۲۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600" alt="تیرامیسو">
-   <div class="product-info"><h3><span class="number">17</span> تیرامیسو</h3><p>دسر ایتالیایی</p><div class="price">۱۶۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="کروسان">
-   <div class="product-info"><h3><span class="number">18</span> کروسان</h3><p>شیرینی فرانسوی</p><div class="price">۹۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1562376552-0d160a2f238d?w=600" alt="وافل">
-   <div class="product-info"><h3><span class="number">19</span> وافل</h3><p>وافل با شکلات</p><div class="price">۱۴۰ هزار تومان</div></div>
-  </article>
-
-  <article class="product">
-   <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=600" alt="بستنی">
-   <div class="product-info"><h3><span class="number">20</span> بستنی</h3><p>بستنی مخصوص کافه</p><div class="price">۱۰۰ هزار تومان</div></div>
-  </article>
-
- </div>
-</section>
-
-<div class="note">
- <h3>یک انتخاب، یک تجربه متفاوت</h3>
- <p>در MAYA، برای هر سلیقه‌ای طعمی خاص وجود دارد.</p>
-</div>
+ <div id="menu"></div>
 
 </main>
 
 <footer>
  <div class="footer-logo">MAYA</div>
- <p>COFFEE HOUSE</p>
- <p>© 2026 MAYA CAFE | تمامی حقوق محفوظ است.</p>
- <p>از انتخاب شما متشکریم.</p>
+ <p>CAFE | لحظه‌ای برای خودت</p>
+ <p>© 2026 MAYA CAFE</p>
 </footer>
+
+<script>
+const groups = [
+{
+ id:"hot",
+ title:"قهوه‌های گرم",
+ products:[
+  ["اسپرسو","قهوه غلیظ و خوش عطر","۸۰ هزار تومان","https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=700&q=80"],
+  ["آمریکانو","اسپرسو با آب داغ","۹۰ هزار تومان","https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=700&q=80"],
+  ["کاپوچینو","قهوه با شیر و کف شیر","۱۲۰ هزار تومان","https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=80"],
+  ["لاته","اسپرسو و شیر تازه","۱۱۰ هزار تومان","https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"],
+  ["موکا","ترکیب قهوه و شکلات","۱۳۰ هزار تومان","https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80"]
+ ]
+},
+{
+ id:"cold",
+ title:"نوشیدنی‌های سرد",
+ products:[
+  ["آیس کافی","قهوه سرد و خنک","۱۳۰ هزار تومان","https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80"],
+  ["آیس لاته","شیر سرد و اسپرسو","۱۴۰ هزار تومان","https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"],
+  ["فراپه","نوشیدنی سرد و کف‌دار","۱۵۰ هزار تومان","https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80"],
+  ["موهیتو","نعناع و لیموی تازه","۱۲۰ هزار تومان","https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=700&q=80"],
+  ["لیموناد","آب لیموی طبیعی","۱۰۰ هزار تومان","https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=700&q=80"]
+ ]
+},
+{
+ id:"tea",
+ title:"چای و دمنوش",
+ products:[
+  ["چای سیاه","چای ایرانی خوش عطر","۵۰ هزار تومان","https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80"],
+  ["چای سبز","چای سبز طبیعی","۷۰ هزار تومان","https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80"],
+  ["دمنوش گل گاوزبان","دمنوش گیاهی","۸۰ هزار تومان","https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=80"],
+  ["چای ماسالا","چای با ادویه‌های معطر","۱۱۰ هزار تومان","https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=80"]
+ ]
+},
+{
+ id:"dessert",
+ title:"کیک و دسر",
+ products:[
+  ["چیزکیک","کیک پنیری خوشمزه","۱۵۰ هزار تومان","https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=80"],
+  ["براونی شکلاتی","کیک شکلاتی نرم","۱۲۰ هزار تومان","https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"],
+  ["تیرامیسو","دسر ایتالیایی","۱۶۰ هزار تومان","https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80"],
+  ["کروسان","شیرینی فرانسوی","۹۰ هزار تومان","https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80"],
+  ["وافل","وافل با شکلات","۱۴۰ هزار تومان","https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=700&q=80"],
+  ["بستنی","بستنی مخصوص کافه","۱۰۰ هزار تومان","https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80"]
+ ]
+}
+];
+
+const menu = document.getElementById("menu");
+
+groups.forEach(group=>{
+ const section=document.createElement("section");
+ section.className="category";
+ section.id=group.id;
+
+ section.innerHTML=`
+  <div class="category-title">
+   <h2>${group.title}</h2><span></span>
+  </div>
+  <div class="products">
+   ${group.products.map((p,i)=>`
+    <article class="product">
+     <img src="${p[3]}" alt="${p[0]}" loading="lazy">
+     <div class="product-info">
+      <span class="number">${String(i+1).padStart(2,"0")}</span>
+      <h3>${p[0]}</h3>
+      <p>${p[1]}</p>
+      <div class="product-bottom">
+       <span class="price">${p[2]}</span>
+      </div>
+     </div>
+    </article>
+   `).join("")}
+  </div>
+ `;
+ menu.appendChild(section);
+});
+
+const search=document.getElementById("search");
+const empty=document.getElementById("empty");
+
+search.addEventListener("input",()=>{
+ const value=search.value.trim().toLowerCase();
+ let count=0;
+
+ document.querySelectorAll(".product").forEach(card=>{
+  const show=card.innerText.toLowerCase().includes(value);
+  card.style.display=show?"":"none";
+  if(show) count++;
+ });
+
+ document.querySelectorAll(".category").forEach(section=>{
+  const visible=section.querySelectorAll(
+   '.product:not([style*="display: none"])'
+  ).length;
+  section.style.display=visible?"":"none";
+ });
+
+ empty.style.display=count===0?"block":"none";
+});
+</script>
 
 </body>
 </html>
-
