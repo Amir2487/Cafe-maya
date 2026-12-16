@@ -1,141 +1,242 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>کافه آفتاب | تجربه طعم آرامش</title>
+<meta name="theme-color" content="#211b17">
+<title>MAYA CAFE | کافه مایا</title>
+
 <style>
+:root{
+ --dark:#211b17;
+ --brown:#493326;
+ --gold:#b99768;
+ --cream:#f6f2eb;
+ --white:#fffefa;
+ --muted:#887d72;
+}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Tahoma,sans-serif;background:#f8f4ed;color:#30251e;line-height:1.8}
-header{background:#30251e;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
-.logo{font-size:25px;color:#e5b66c;font-weight:bold}
-nav{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px;transition:.3s}
-nav a:hover{color:#e5b66c}
-.menu-icon{background:#c58b45;color:white!important;padding:9px 15px;border-radius:8px;font-weight:bold}
-.menu-icon:hover{background:#a66e2e}
-.hero{min-height:550px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600');background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:white;padding:30px}
-.hero h1{font-size:45px;margin-bottom:15px}
-.hero p{font-size:18px;margin-bottom:25px}
-.btn{display:inline-block;background:#c58b45;color:white;padding:12px 28px;border-radius:8px;text-decoration:none;transition:.3s}
-.btn:hover{background:#a66e2e}
-section{padding:65px 8%;text-align:center}
-.section-title{font-size:30px;margin-bottom:35px;color:#704b2b}
-.about p{max-width:750px;margin:auto}
-.menu-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.menu-item{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #00000012;transition:.3s}
-.menu-item:hover{transform:translateY(-5px)}
-.menu-item img{width:100%;height:180px;object-fit:cover}
-.menu-info{padding:18px}
-.price{color:#b47732;font-weight:bold;margin-top:8px}
-.full-menu{margin-top:35px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.gallery img{width:100%;height:210px;object-fit:cover;border-radius:10px;transition:.3s}
-.gallery img:hover{transform:scale(1.03)}
-.review{background:white;padding:25px;border-radius:12px;max-width:650px;margin:15px auto;box-shadow:0 3px 12px #00000010}
-.contact{background:#eee3d2}
-.contact p{margin:10px}
-form{max-width:500px;margin:25px auto;display:flex;flex-direction:column;gap:12px}
-input,textarea,button{padding:13px;border:1px solid #ddd;border-radius:7px;font-family:inherit;font-size:14px}
-button{background:#704b2b;color:white;cursor:pointer;transition:.3s}
-button:hover{background:#a66e2e}
-footer{background:#30251e;color:white;text-align:center;padding:25px}
-@media(max-width:700px){
-header{flex-direction:column;gap:15px}
-nav{justify-content:center;gap:12px}
-.hero h1{font-size:32px}
-.hero p{font-size:15px}
-.section-title{font-size:25px}
+body{font-family:Tahoma,sans-serif;background:var(--cream);color:var(--dark);line-height:1.9}
+a{text-decoration:none;color:inherit}
+header{
+ position:sticky;top:0;z-index:100;
+ background:rgba(33,27,23,.98);color:white;
+ padding:14px 7%;display:flex;align-items:center;
+ justify-content:space-between;border-bottom:1px solid #ffffff18;
+}
+.logo{font-family:Georgia,serif;font-size:29px;letter-spacing:4px;color:#d5b68b;font-weight:bold}
+.logo small{display:block;font-family:Tahoma;font-size:9px;letter-spacing:5px;text-align:center;color:#e9dfd2}
+nav{display:flex;align-items:center;gap:24px}
+nav a{font-size:13px;color:#eee5dc;transition:.3s}
+nav a:hover{color:var(--gold)}
+.nav-btn{background:var(--gold);color:var(--dark);padding:8px 17px}
+.hero{
+ min-height:650px;
+ background:linear-gradient(90deg,rgba(0,0,0,.2),rgba(0,0,0,.76)),
+ url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1800') center/cover;
+ display:flex;align-items:center;padding:70px 10%;color:white;
+}
+.hero-content{max-width:570px;animation:fadeUp 1s ease}
+.eyebrow{color:#d9bd95;letter-spacing:4px;font-size:12px;margin-bottom:20px}
+.hero h1{font-size:clamp(38px,6vw,67px);line-height:1.5;margin-bottom:18px}
+.hero h1 span{color:#d9bd95}
+.hero p{font-size:16px;color:#e6ddd4;margin-bottom:30px}
+.btn{
+ display:inline-block;padding:12px 27px;background:var(--gold);
+ color:var(--dark);font-size:13px;border:1px solid var(--gold);
+ transition:.3s;
+}
+.btn:hover{background:transparent;color:white}
+.btn-outline{background:transparent;color:white;border-color:#ffffff80;margin-right:10px}
+section{padding:85px 9%}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading span{color:var(--gold);font-size:11px;letter-spacing:4px}
+.section-heading h2{font-size:31px;font-weight:500;margin-top:8px}
+.section-heading p{color:var(--muted);font-size:13px;margin-top:8px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-img{height:420px;overflow:hidden}
+.about-img img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.about-img:hover img{transform:scale(1.04)}
+.about-text h2{font-size:34px;font-weight:500;margin-bottom:20px}
+.about-text p{font-size:14px;color:var(--muted);margin-bottom:20px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.feature{border-right:2px solid var(--gold);padding-right:13px}
+.feature strong{display:block;font-size:15px}
+.feature small{font-size:11px;color:var(--muted)}
+.special{background:var(--white)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.product{background:white;overflow:hidden;border:1px solid #eae3d8;transition:.3s}
+.product:hover{transform:translateY(-6px);box-shadow:0 12px 30px #0000000c}
+.product img{width:100%;height:190px;object-fit:cover;display:block}
+.product-info{padding:17px}
+.product-info h3{font-size:16px;font-weight:500}
+.product-info p{font-size:12px;color:var(--muted);margin:7px 0}
+.price{color:#9a7547;font-weight:bold;font-size:13px}
+.center{text-align:center;margin-top:35px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery img{width:100%;height:240px;object-fit:cover;transition:.4s;display:block}
+.gallery img:hover{filter:brightness(.8);transform:scale(1.01)}
+.contact{background:#eae1d5;display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.contact-info h2{font-size:30px;font-weight:500;margin-bottom:20px}
+.contact-info p{font-size:13px;margin:12px 0;color:#65584d}
+form{display:flex;flex-direction:column;gap:12px}
+input,textarea{width:100%;padding:14px;background:#fffefa;border:1px solid #d9cdbd;font-family:Tahoma;font-size:13px;outline:none}
+input:focus,textarea:focus{border-color:var(--gold)}
+textarea{min-height:100px;resize:vertical}
+button{padding:14px;background:var(--dark);color:white;border:0;cursor:pointer;font-family:Tahoma;font-size:14px}
+button:hover{background:var(--brown)}
+footer{background:var(--dark);color:#d9d0c6;padding:40px 8%;text-align:center}
+.footer-logo{font-family:Georgia,serif;color:#d5b68b;font-size:27px;letter-spacing:5px}
+footer p{font-size:11px;margin-top:10px;color:#a99b8c}
+@keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){
+ .products{grid-template-columns:repeat(2,1fr)}
+ .about{gap:25px}
+}
+@media(max-width:600px){
+ header{padding:13px 5%;flex-direction:column;gap:12px}
+ nav{gap:13px;justify-content:center;flex-wrap:wrap}
+ nav a{font-size:11px}
+ .logo{font-size:25px}
+ .hero{min-height:570px;padding:55px 7%;background-position:60%}
+ .hero h1{font-size:39px}
+ section{padding:60px 6%}
+ .about,.contact{grid-template-columns:1fr}
+ .about-img{height:300px;order:2}
+ .about-text h2{font-size:27px}
+ .features{gap:10px}
+ .feature strong{font-size:12px}
+ .feature small{font-size:10px}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .product img{height:140px}
+ .product-info{padding:12px}
+ .product-info h3{font-size:14px}
+ .product-info p{font-size:10px}
+ .price{font-size:11px}
+ .gallery{grid-template-columns:1fr 1fr;gap:9px}
+ .gallery img{height:150px}
+ .gallery img:last-child{grid-column:span 2}
+ .section-heading h2{font-size:25px}
 }
 </style>
 </head>
 <body>
+
 <header>
-    <div class="logo">☀ کافه آفتاب</div>
-    <nav>
-        <a href="#home">خانه</a>
-        <a href="#about">درباره ما</a>
-        <a href="menu.html" class="menu-icon">☰ منوی کافه</a>
-        <a href="#gallery">گالری</a>
-        <a href="#contact">تماس با ما</a>
-    </nav>
+ <a href="index.html" class="logo">MAYA<small>COFFEE HOUSE</small></a>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#about">داستان ما</a>
+  <a href="menu.html" class="nav-btn">منوی کافه</a>
+  <a href="#gallery">گالری</a>
+  <a href="#contact">تماس</a>
+ </nav>
 </header>
 
+<main>
 <div class="hero" id="home">
-    <h1>به کافه آفتاب خوش آمدید</h1>
-    <p>طعم آرامش را در هر فنجان تجربه کنید.</p>
-    <a href="menu.html" class="btn">مشاهده منوی کامل</a>
+ <div class="hero-content">
+  <div class="eyebrow">WELCOME TO MAYA</div>
+  <h1>لحظه‌ای برای <span>خودت</span></h1>
+  <p>در مایا، هر فنجان قهوه شروع یک تجربه متفاوت است. جایی برای آرامش، طعم‌های خاص و لحظاتی به‌یادماندنی.</p>
+  <a href="menu.html" class="btn">مشاهده منو</a>
+  <a href="#about" class="btn btn-outline">داستان مایا</a>
+ </div>
 </div>
 
 <section class="about" id="about">
-    <h2 class="section-title">درباره کافه ما</h2>
-    <p>کافه آفتاب جایی برای تجربه لحظات آرام و لذت‌بخش است. ما با استفاده از مواد اولیه باکیفیت و نوشیدنی‌های تازه تلاش می‌کنیم بهترین تجربه را برای شما فراهم کنیم. منتظر حضور گرم شما هستیم.</p>
+ <div class="about-img">
+  <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900" alt="فضای قهوه مایا">
+ </div>
+ <div class="about-text">
+  <div class="eyebrow">OUR STORY</div>
+  <h2>داستان یک فنجان خاص</h2>
+  <p>مایا جایی برای فاصله گرفتن از شلوغی روزمره است؛ جایی که عطر قهوه، طراحی دلنشین و لحظه‌های آرام در کنار هم قرار می‌گیرند.</p>
+  <p>ما باور داریم یک فنجان قهوه خوب می‌تواند روز شما را زیباتر کند. به همین دلیل، کیفیت و توجه به جزئیات را در اولویت قرار داده‌ایم.</p>
+  <div class="features">
+   <div class="feature"><strong>کیفیت برتر</strong><small>انتخاب دقیق مواد اولیه</small></div>
+   <div class="feature"><strong>طعم خاص</strong><small>تجربه‌ای متفاوت</small></div>
+   <div class="feature"><strong>فضای آرام</strong><small>برای لحظات شما</small></div>
+  </div>
+ </div>
 </section>
 
-<section id="menu">
-    <h2 class="section-title">پیشنهادهای ویژه کافه</h2>
-    <div class="menu-container">
-        <div class="menu-item">
-            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="کاپوچینو">
-            <div class="menu-info"><h3>کاپوچینو</h3><p>قهوه اسپرسو با شیر و کف شیر</p><div class="price">۱۲۰ هزار تومان</div></div>
-        </div>
-        <div class="menu-item">
-            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="آیس کافی">
-            <div class="menu-info"><h3>آیس کافی</h3><p>قهوه سرد و خنک مخصوص</p><div class="price">۱۳۰ هزار تومان</div></div>
-        </div>
-        <div class="menu-item">
-            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600" alt="لاته">
-            <div class="menu-info"><h3>لاته</h3><p>ترکیب اسپرسو و شیر تازه</p><div class="price">۱۱۰ هزار تومان</div></div>
-        </div>
-        <div class="menu-item">
-            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="کروسان">
-            <div class="menu-info"><h3>کروسان</h3><p>شیرینی تازه و خوشمزه</p><div class="price">۹۰ هزار تومان</div></div>
-        </div>
-    </div>
-    <div class="full-menu"><a href="menu.html" class="btn">مشاهده تمام ۲۰ محصول</a></div>
+<section class="special" id="special">
+ <div class="section-heading">
+  <span>MAYA SELECTION</span>
+  <h2>پیشنهادهای ویژه مایا</h2>
+  <p>انتخاب‌هایی برای لذت بردن از لحظه‌ها</p>
+ </div>
+ <div class="products">
+  <article class="product">
+   <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600" alt="کاپوچینو">
+   <div class="product-info"><h3>کاپوچینو</h3><p>اسپرسو با شیر و کف شیر لطیف</p><div class="price">۱۲۰ هزار تومان</div></div>
+  </article>
+  <article class="product">
+   <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="آیس کافی">
+   <div class="product-info"><h3>آیس کافی</h3><p>قهوه سرد و خنک مخصوص</p><div class="price">۱۳۰ هزار تومان</div></div>
+  </article>
+  <article class="product">
+   <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600" alt="لاته">
+   <div class="product-info"><h3>لاته</h3><p>ترکیب اسپرسو و شیر تازه</p><div class="price">۱۱۰ هزار تومان</div></div>
+  </article>
+  <article class="product">
+   <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="کروسان">
+   <div class="product-info"><h3>کروسان</h3><p>شیرینی تازه و خوشمزه</p><div class="price">۹۰ هزار تومان</div></div>
+  </article>
+ </div>
+ <div class="center"><a href="menu.html" class="btn">مشاهده منوی کامل</a></div>
 </section>
 
 <section id="gallery">
-    <h2 class="section-title">گالری تصاویر</h2>
-    <div class="gallery">
-        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600" alt="قهوه">
-        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="فضای کافه">
-        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600" alt="داخل کافه">
-    </div>
-</section>
-
-<section>
-    <h2 class="section-title">نظرات مشتریان</h2>
-    <div class="review"><h3>⭐⭐⭐⭐⭐</h3><p>محیط بسیار زیبا و قهوه‌های باکیفیتی دارد.</p><strong>مشتری شماره یک</strong></div>
-    <div class="review"><h3>⭐⭐⭐⭐⭐</h3><p>یکی از بهترین کافه‌هایی است که تجربه کرده‌ام.</p><strong>مشتری شماره دو</strong></div>
+ <div class="section-heading">
+  <span>THE MAYA EXPERIENCE</span>
+  <h2>نگاهی به دنیای مایا</h2>
+  <p>جزئیاتی از دنیای قهوه و آرامش</p>
+ </div>
+ <div class="gallery">
+  <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700" alt="قهوه تازه">
+  <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700" alt="قهوه و دانه‌ها">
+  <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=700" alt="فضای کافه">
+ </div>
 </section>
 
 <section class="contact" id="contact">
-    <h2 class="section-title">تماس با ما</h2>
-    <p>📍 آدرس: تهران، خیابان ولیعصر</p>
-    <p>📞 تلفن: 021-12345678</p>
-    <p>📷 اینستاگرام: @cafe_aftab</p>
-    <p>🕒 ساعت کاری: ۹ صبح تا ۱۱ شب</p>
-    <h3>رزرو میز</h3>
-    <form id="reservationForm">
-        <input type="text" placeholder="نام شما" required>
-        <input type="tel" placeholder="شماره تماس" required>
-        <input type="date" required>
-        <textarea placeholder="توضیحات بیشتر"></textarea>
-        <button type="submit">ثبت درخواست رزرو</button>
-    </form>
+ <div class="contact-info">
+  <div class="eyebrow">GET IN TOUCH</div>
+  <h2>به مایا سر بزنید</h2>
+  <p>📍 آدرس: تهران، خیابان ولیعصر (اطلاعات نمونه)</p>
+  <p>📞 تلفن: 021-12345678 (شماره نمونه)</p>
+  <p>📷 اینستاگرام: @maya.cafe</p>
+  <p>🕒 ساعت کاری: ۹ صبح تا ۱۱ شب (اطلاعات نمونه)</p>
+  <p>برای رزرو میز یا پرسیدن سؤال، فرم مقابل را تکمیل کنید.</p>
+ </div>
+ <div>
+  <h3 style="margin-bottom:18px;font-weight:500">درخواست رزرو میز</h3>
+  <form id="reservationForm">
+   <input type="text" placeholder="نام شما" required>
+   <input type="tel" placeholder="شماره تماس" required>
+   <input type="date" required>
+   <textarea placeholder="تعداد نفرات یا توضیحات بیشتر"></textarea>
+   <button type="submit">ثبت درخواست رزرو</button>
+  </form>
+ </div>
 </section>
+</main>
 
 <footer>
-    <p>© 2026 کافه آفتاب | تمامی حقوق محفوظ است.</p>
-    <p>با عشق برای دوستداران قهوه ❤️</p>
+ <div class="footer-logo">MAYA</div>
+ <p>COFFEE HOUSE</p>
+ <p>© 2026 MAYA CAFE | تمامی حقوق محفوظ است.</p>
+ <p>یک فنجان قهوه، یک لحظه آرامش.</p>
 </footer>
 
 <script>
-document.getElementById("reservationForm").addEventListener("submit", function(event) {
-    event.preventDefault();
-    alert("درخواست شما ثبت شد! (نسخه نمایشی)");
-    this.reset();
+document.getElementById("reservationForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ alert("درخواست شما در نسخه نمایشی ثبت شد. برای رزرو واقعی باید سیستم ارسال اطلاعات متصل شود.");
+ this.reset();
 });
 </script>
 </body>
