@@ -315,7 +315,6 @@ footer p{font-size:12px;margin-top:5px}
  </nav>
 
  <div id="empty" class="empty">محصولی پیدا نشد.</div>
-
  <div id="menu"></div>
 
 </main>
@@ -332,44 +331,44 @@ const groups = [
  id:"hot",
  title:"قهوه‌های گرم",
  products:[
-  ["اسپرسو","قهوه غلیظ و خوش عطر","۸۰ هزار تومان","https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=700&q=80"],
-  ["آمریکانو","اسپرسو با آب داغ","۹۰ هزار تومان","https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=700&q=80"],
-  ["کاپوچینو","قهوه با شیر و کف شیر","۱۲۰ هزار تومان","https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=80"],
-  ["لاته","اسپرسو و شیر تازه","۱۱۰ هزار تومان","https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"],
-  ["موکا","ترکیب قهوه و شکلات","۱۳۰ هزار تومان","https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80"]
+  ["اسپرسو","قهوه غلیظ و خوش عطر","۸۰ هزار تومان","images/espresso.jpg"],
+  ["آمریکانو","اسپرسو با آب داغ","۹۰ هزار تومان","images/americano.jpg"],
+  ["کاپوچینو","قهوه با شیر و کف شیر","۱۲۰ هزار تومان","images/cappuccino.jpg"],
+  ["لاته","اسپرسو و شیر تازه","۱۱۰ هزار تومان","images/latte.jpg"],
+  ["موکا","ترکیب قهوه و شکلات","۱۳۰ هزار تومان","images/mocha.jpg"]
  ]
 },
 {
  id:"cold",
  title:"نوشیدنی‌های سرد",
  products:[
-  ["آیس کافی","قهوه سرد و خنک","۱۳۰ هزار تومان","https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80"],
-  ["آیس لاته","شیر سرد و اسپرسو","۱۴۰ هزار تومان","https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80"],
-  ["فراپه","نوشیدنی سرد و کف‌دار","۱۵۰ هزار تومان","https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80"],
-  ["موهیتو","نعناع و لیموی تازه","۱۲۰ هزار تومان","https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=700&q=80"],
-  ["لیموناد","آب لیموی طبیعی","۱۰۰ هزار تومان","https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=700&q=80"]
+  ["آیس کافی","قهوه سرد و خنک","۱۳۰ هزار تومان","images/iced-coffee.jpg"],
+  ["آیس لاته","شیر سرد و اسپرسو","۱۴۰ هزار تومان","images/iced-latte.jpg"],
+  ["فراپه","نوشیدنی سرد و کف‌دار","۱۵۰ هزار تومان","images/frappe.jpg"],
+  ["موهیتو","نعناع و لیموی تازه","۱۲۰ هزار تومان","images/mojito.jpg"],
+  ["لیموناد","آب لیموی طبیعی","۱۰۰ هزار تومان","images/lemonade.jpg"]
  ]
 },
 {
  id:"tea",
  title:"چای و دمنوش",
  products:[
-  ["چای سیاه","چای ایرانی خوش عطر","۵۰ هزار تومان","https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80"],
-  ["چای سبز","چای سبز طبیعی","۷۰ هزار تومان","https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80"],
-  ["دمنوش گل گاوزبان","دمنوش گیاهی","۸۰ هزار تومان","https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=80"],
-  ["چای ماسالا","چای با ادویه‌های معطر","۱۱۰ هزار تومان","https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=80"]
+  ["چای سیاه","چای ایرانی خوش عطر","۵۰ هزار تومان","images/black-tea.jpg"],
+  ["چای سبز","چای سبز طبیعی","۷۰ هزار تومان","images/green-tea.jpg"],
+  ["دمنوش گل گاوزبان","دمنوش گیاهی","۸۰ هزار تومان","images/boragh-herbal-tea.jpg"],
+  ["چای ماسالا","چای با ادویه‌های معطر","۱۱۰ هزار تومان","images/masala-tea.jpg"]
  ]
 },
 {
  id:"dessert",
  title:"کیک و دسر",
  products:[
-  ["چیزکیک","کیک پنیری خوشمزه","۱۵۰ هزار تومان","https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=80"],
-  ["براونی شکلاتی","کیک شکلاتی نرم","۱۲۰ هزار تومان","https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=80"],
-  ["تیرامیسو","دسر ایتالیایی","۱۶۰ هزار تومان","https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80"],
-  ["کروسان","شیرینی فرانسوی","۹۰ هزار تومان","https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80"],
-  ["وافل","وافل با شکلات","۱۴۰ هزار تومان","https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=700&q=80"],
-  ["بستنی","بستنی مخصوص کافه","۱۰۰ هزار تومان","https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80"]
+  ["چیزکیک","کیک پنیری خوشمزه","۱۵۰ هزار تومان","images/cheesecake.jpg"],
+  ["براونی شکلاتی","کیک شکلاتی نرم","۱۲۰ هزار تومان","images/brownie.jpg"],
+  ["تیرامیسو","دسر ایتالیایی","۱۶۰ هزار تومان","images/tiramisu.jpg"],
+  ["کروسان","شیرینی فرانسوی","۹۰ هزار تومان","images/croissant.jpg"],
+  ["وافل","وافل با شکلات","۱۴۰ هزار تومان","images/waffle.jpg"],
+  ["بستنی","بستنی مخصوص کافه","۱۰۰ هزار تومان","images/ice-cream.jpg"]
  ]
 }
 ];
@@ -388,7 +387,12 @@ groups.forEach(group=>{
   <div class="products">
    ${group.products.map((p,i)=>`
     <article class="product">
-     <img src="${p[3]}" alt="${p[0]}" loading="lazy">
+     <img
+      src="${p[3]}"
+      alt="${p[0]}"
+      loading="lazy"
+      onerror="this.onerror=null;this.alt='تصویر محصول در دسترس نیست';"
+     >
      <div class="product-info">
       <span class="number">${String(i+1).padStart(2,"0")}</span>
       <h3>${p[0]}</h3>
