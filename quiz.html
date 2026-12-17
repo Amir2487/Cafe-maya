@@ -1,0 +1,637 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#211812">
+<title>شخصیت قهوه‌ای تو چیه؟ | MAYA CAFE</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, sans-serif;
+  background: #17120f;
+  color: #f5eadc;
+  min-height: 100vh;
+  line-height: 1.9;
+}
+
+header {
+  padding: 24px 18px;
+  text-align: center;
+  border-bottom: 1px solid #49372b;
+}
+
+.logo {
+  color: #d7b477;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  letter-spacing: 5px;
+  direction: ltr;
+}
+
+header p {
+  color: #bca995;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.container {
+  width: 92%;
+  max-width: 650px;
+  margin: 45px auto;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cup {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 25px;
+  color: #e6c58e;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  color: #bca995;
+  font-size: 14px;
+}
+
+.quiz-card {
+  background: #251b15;
+  border: 1px solid #594332;
+  border-radius: 20px;
+  padding: 25px 20px;
+  box-shadow: 0 15px 40px #0005;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  color: #c9ad88;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.progress {
+  height: 6px;
+  background: #49372b;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: #c9a46c;
+  transition: .3s;
+}
+
+#question {
+  font-size: 19px;
+  margin-bottom: 20px;
+  color: #f4e3ca;
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+}
+
+.option {
+  width: 100%;
+  text-align: right;
+  padding: 14px;
+  border: 1px solid #654d38;
+  border-radius: 12px;
+  background: #30231b;
+  color: #f5eadc;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.option:hover {
+  border-color: #d0ad76;
+  background: #403022;
+}
+
+.option.selected {
+  border-color: #d5b17b;
+  background: #59432e;
+  color: #fff0d6;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.nav-btn {
+  padding: 11px 22px;
+  border-radius: 10px;
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  font-size: 13px;
+}
+
+.next {
+  background: #c6a16c;
+  color: #211812;
+  flex: 1;
+}
+
+.back {
+  background: transparent;
+  color: #d8c3a7;
+  border: 1px solid #654d38;
+}
+
+.nav-btn:disabled {
+  opacity: .35;
+  cursor: not-allowed;
+}
+
+.result {
+  display: none;
+  text-align: center;
+  background: #251b15;
+  border: 1px solid #80613d;
+  border-radius: 20px;
+  padding: 30px 22px;
+}
+
+.result-icon {
+  font-size: 75px;
+  margin-bottom: 12px;
+}
+
+.result h2 {
+  color: #e6c58e;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.result-desc {
+  color: #d2c0ab;
+  font-size: 14px;
+  margin: 15px 0;
+}
+
+.recommend {
+  margin-top: 22px;
+  padding: 16px;
+  border-radius: 13px;
+  background: #39291e;
+  border: 1px solid #6b5036;
+}
+
+.recommend small {
+  color: #c9a46c;
+}
+
+.recommend h3 {
+  color: #f0d7ad;
+  margin-top: 5px;
+}
+
+.result-buttons {
+  display: grid;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.result-buttons button,
+.result-buttons a {
+  display: block;
+  padding: 13px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.share {
+  background: #c6a16c;
+  color: #211812;
+  border: none;
+}
+
+.restart {
+  background: transparent;
+  color: #e4cba9;
+  border: 1px solid #80613d;
+}
+
+.home {
+  display: inline-block;
+  text-align: center;
+  margin-top: 25px;
+  color: #c9a46c;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+footer {
+  text-align: center;
+  color: #806d5b;
+  font-size: 11px;
+  padding: 25px;
+}
+
+@media(max-width:480px) {
+  .container {
+    margin: 28px auto;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .quiz-card {
+    padding: 20px 15px;
+  }
+
+  #question {
+    font-size: 17px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MAYA CAFE</div>
+  <p>یک تجربه متفاوت از دنیای قهوه</p>
+</header>
+
+<main class="container">
+
+  <section class="intro">
+    <div class="cup">☕</div>
+    <h1>شخصیت قهوه‌ای تو چیه؟</h1>
+    <p>
+      به چند سؤال کوتاه جواب بده و ببین
+      کدوم قهوه بیشتر به شخصیتت میاد!
+    </p>
+  </section>
+
+  <section class="quiz-card" id="quiz">
+
+    <div class="progress-info">
+      <span id="question-number">سؤال ۱ از ۸</span>
+      <span id="percent">۱۲٪</span>
+    </div>
+
+    <div class="progress">
+      <div class="progress-bar" id="progress"></div>
+    </div>
+
+    <h2 id="question"></h2>
+
+    <div class="options" id="options"></div>
+
+    <div class="navigation">
+      <button class="nav-btn back" id="back" onclick="previousQuestion()">
+        قبلی
+      </button>
+
+      <button class="nav-btn next" id="next" onclick="nextQuestion()" disabled>
+        سؤال بعدی
+      </button>
+    </div>
+
+  </section>
+
+  <section class="result" id="result">
+
+    <div class="result-icon" id="result-icon"></div>
+
+    <h2 id="result-title"></h2>
+
+    <p class="result-desc" id="result-description"></p>
+
+    <div class="recommend">
+      <small>پیشنهاد اختصاصی MAYA CAFE برای تو</small>
+      <h3 id="recommendation"></h3>
+    </div>
+
+    <div class="result-buttons">
+      <button class="share" onclick="shareResult()">
+        اشتراک‌گذاری شخصیت من
+      </button>
+
+      <button class="restart" onclick="restartQuiz()">
+        دوباره امتحان کن
+      </button>
+    </div>
+
+  </section>
+
+  <div style="text-align:center">
+    <a class="home" href="index.html">بازگشت به صفحه اصلی مایا ←</a>
+  </div>
+
+</main>
+
+<footer>
+  MAYA CAFE | A LITTLE MOMENT OF JOY
+</footer>
+
+<script>
+
+const questions = [
+  {
+    question: "۱. وقتی وارد کافه می‌شی، بیشتر دنبال چی هستی؟",
+    options: [
+      ["یک شروع پرانرژی", "espresso"],
+      ["آرامش و یک فضای دلنشین", "latte"],
+      ["تجربه‌ای خنک و متفاوت", "iced"],
+      ["یک خوراکی شیرین و خوشمزه", "mocha"]
+    ]
+  },
+  {
+    question: "۲. کدوم حال‌وهوا رو بیشتر دوست داری؟",
+    options: [
+      ["صبح زود و شروع یک روز تازه", "espresso"],
+      ["عصر آرام و بارونی", "latte"],
+      ["یک روز آفتابی و پرجنب‌وجوش", "iced"],
+      ["یک شب گرم و دلنشین", "mocha"]
+    ]
+  },
+  {
+    question: "۳. اگر قرار باشه یک سفر بری، کدوم رو انتخاب می‌کنی؟",
+    options: [
+      ["یک سفر هیجان‌انگیز و چالشی", "espresso"],
+      ["یک سفر آرام به طبیعت", "latte"],
+      ["یک سفر ناگهانی و ماجراجویانه", "iced"],
+      ["یک سفر دونفره و خاطره‌انگیز", "mocha"]
+    ]
+  },
+  {
+    question: "۴. دوستانت بیشتر تو رو چطور توصیف می‌کنن؟",
+    options: [
+      ["قاطع و بااراده", "espresso"],
+      ["مهربون و قابل اعتماد", "latte"],
+      ["شاد و پرانرژی", "iced"],
+      ["خوش‌ذوق و خیال‌پرداز", "mocha"]
+    ]
+  },
+  {
+    question: "۵. کدوم طعم رو بیشتر می‌پسندی؟",
+    options: [
+      ["تلخ و قوی", "espresso"],
+      ["ملایم و متعادل", "latte"],
+      ["خنک و تازه", "iced"],
+      ["شکلاتی و شیرین", "mocha"]
+    ]
+  },
+  {
+    question: "۶. آخر هفته ایده‌آلت چطوری می‌گذره؟",
+    options: [
+      ["انجام دادن یک کار جدید", "espresso"],
+      ["استراحت و کتاب خوندن", "latte"],
+      ["بیرون رفتن و تفریح", "iced"],
+      ["فیلم دیدن و خوردن یک دسر", "mocha"]
+    ]
+  },
+  {
+    question: "۷. کدوم رنگ بیشتر به سلیقه‌ات نزدیکه؟",
+    options: [
+      ["قهوه‌ای تیره", "espresso"],
+      ["کرم و بژ", "latte"],
+      ["آبی روشن", "iced"],
+      ["شکلاتی و طلایی", "mocha"]
+    ]
+  },
+  {
+    question: "۸. اگر بخوای یک جمله برای خودت انتخاب کنی، کدومه؟",
+    options: [
+      ["من برای هدف‌هام می‌جنگم.", "espresso"],
+      ["آرامش، انتخاب منه.", "latte"],
+      ["زندگی یک ماجراجوییه!", "iced"],
+      ["از لحظه‌های کوچک لذت می‌برم.", "mocha"]
+    ]
+  }
+];
+
+const personalities = {
+  espresso: {
+    title: "شخصیت اسپرسو",
+    icon: "☕",
+    description:
+      "تو فردی جسور، بااراده و هدفمندی. از چالش‌ها نمی‌ترسی و دوست داری همیشه رو به جلو حرکت کنی. حضورت پرقدرت و تأثیرگذاره!",
+    drink: "اسپرسو"
+  },
+
+  latte: {
+    title: "شخصیت لاته",
+    icon: "🥛",
+    description:
+      "تو فردی آرام، مهربون و متعادلی. به جزئیات اهمیت می‌دی و از لحظه‌های ساده زندگی لذت می‌بری. بودن در کنارت حس خوبی به دیگران می‌ده.",
+    drink: "لاته"
+  },
+
+  iced: {
+    title: "شخصیت آیس‌کافی",
+    icon: "🧊",
+    description:
+      "تو پرانرژی، خلاق و ماجراجویی! از تجربه‌های جدید استقبال می‌کنی و دوست داری زندگی همیشه پر از اتفاق‌های تازه باشه.",
+    drink: "آیس کافی"
+  },
+
+  mocha: {
+    title: "شخصیت موکا",
+    icon: "🍫",
+    description:
+      "تو خوش‌ذوق، خیال‌پرداز و دوستدار لحظه‌های شیرینی. به زیبایی‌های اطرافت توجه می‌کنی و همیشه دنبال ساختن خاطره‌های قشنگی.",
+    drink: "موکا"
+  }
+};
+
+let currentQuestion = 0;
+let answers = Array(questions.length).fill(null);
+let finalPersonality = null;
+
+const questionElement = document.getElementById("question");
+const optionsElement = document.getElementById("options");
+const nextButton = document.getElementById("next");
+const backButton = document.getElementById("back");
+
+function renderQuestion() {
+  const item = questions[currentQuestion];
+
+  questionElement.textContent = item.question;
+
+  optionsElement.innerHTML = "";
+
+  item.options.forEach((option, index) => {
+    const button = document.createElement("button");
+
+    button.className = "option";
+    button.textContent = option[0];
+
+    if (answers[currentQuestion] === option[1]) {
+      button.classList.add("selected");
+    }
+
+    button.onclick = () => selectAnswer(option[1]);
+
+    optionsElement.appendChild(button);
+  });
+
+  const number = currentQuestion + 1;
+  const percentage = Math.round(number / questions.length * 100);
+
+  document.getElementById("question-number").textContent =
+    `سؤال ${number} از ${questions.length}`;
+
+  document.getElementById("percent").textContent =
+    percentage + "٪";
+
+  document.getElementById("progress").style.width =
+    percentage + "%";
+
+  backButton.disabled = currentQuestion === 0;
+
+  nextButton.disabled = answers[currentQuestion] === null;
+
+  nextButton.textContent =
+    currentQuestion === questions.length - 1
+      ? "مشاهده نتیجه"
+      : "سؤال بعدی";
+}
+
+function selectAnswer(personality) {
+  answers[currentQuestion] = personality;
+  renderQuestion();
+}
+
+function nextQuestion() {
+  if (answers[currentQuestion] === null) return;
+
+  if (currentQuestion < questions.length - 1) {
+    currentQuestion++;
+    renderQuestion();
+  } else {
+    showResult();
+  }
+}
+
+function previousQuestion() {
+  if (currentQuestion > 0) {
+    currentQuestion--;
+    renderQuestion();
+  }
+}
+
+function showResult() {
+  const scores = {
+    espresso: 0,
+    latte: 0,
+    iced: 0,
+    mocha: 0
+  };
+
+  answers.forEach(answer => {
+    scores[answer]++;
+  });
+
+  const winner = Object.keys(scores).reduce((a, b) =>
+    scores[a] >= scores[b] ? a : b
+  );
+
+  finalPersonality = personalities[winner];
+
+  document.getElementById("quiz").style.display = "none";
+
+  document.getElementById("result").style.display = "block";
+
+  document.getElementById("result-icon").textContent =
+    finalPersonality.icon;
+
+  document.getElementById("result-title").textContent =
+    finalPersonality.title;
+
+  document.getElementById("result-description").textContent =
+    finalPersonality.description;
+
+  document.getElementById("recommendation").textContent =
+    finalPersonality.drink;
+
+  document.getElementById("result").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+async function shareResult() {
+  if (!finalPersonality) return;
+
+  const message =
+    `شخصیت قهوه‌ای من در MAYA CAFE:\n` +
+    `${finalPersonality.title}\n\n` +
+    `${finalPersonality.description}\n\n` +
+    `نوشیدنی پیشنهادی من: ${finalPersonality.drink}\n\n` +
+    `تو هم شخصیت قهوه‌ای خودت رو پیدا کن!`;
+
+  if (navigator.share) {
+    try {
+      await navigator.share({
+        title: "شخصیت قهوه‌ای من | MAYA CAFE",
+        text: message
+      });
+    } catch (error) {
+      // اشتراک‌گذاری لغو شده است.
+    }
+  } else {
+    try {
+      await navigator.clipboard.writeText(message);
+      alert("نتیجه کپی شد! حالا می‌تونی برای دوستانت بفرستی.");
+    } catch (error) {
+      alert(message);
+    }
+  }
+}
+
+function restartQuiz() {
+  currentQuestion = 0;
+  answers = Array(questions.length).fill(null);
+  finalPersonality = null;
+
+  document.getElementById("result").style.display = "none";
+  document.getElementById("quiz").style.display = "block";
+
+  renderQuestion();
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+renderQuestion();
+
+</script>
+
+</body>
+</html>
